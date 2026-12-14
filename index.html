@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>415 — Post-Quantum AI Settlement Layer</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:#05070b;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;
+      background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(239,68,68,.24),transparent),
+      radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+      background-size:100% 100%,28px 28px}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.wrap{max-width:960px;margin:0 auto;padding:20px 24px}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .badge{font-size:11px;padding:3px 9px;border-radius:99px;background:rgba(239,68,68,.12);color:#fca5a5;border:1px solid rgba(239,68,68,.3)}
+    .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ef4444;margin-right:6px;box-shadow:0 0 8px #ef4444}
+    .hero{text-align:center;padding:64px 0 40px}
+    h1{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.12;letter-spacing:-.03em;margin:18px 0;
+      background:linear-gradient(180deg,#fff 35%,#94a3b8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .sub{color:#94a3b8;max-width:610px;margin:0 auto 30px;font-size:16px}
+    .btns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+    .btn1{background:#dc2626;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 0 25px rgba(220,38,38,.4)}
+    .btn2{background:rgba(15,23,42,.85);color:#e2e8f0;padding:12px 22px;border-radius:8px;text-decoration:none;font-size:14px;border:1px solid rgba(255,255,255,.14)}
+    .term{background:#090d16;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px;text-align:left;max-width:680px;margin:0 auto 48px;font-size:12px;color:#94a3b8;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+    .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-bottom:48px}
+    .c6{grid-column:span 6}.c4{grid-column:span 4}.c3{grid-column:span 3}
+    @media(max-width:720px){.c6,.c4,.c3{grid-column:span 12}}
+    .card{background:rgba(15,23,42,.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.09);border-top:1px solid rgba(255,255,255,.18);border-radius:14px;padding:22px;transition:.2s}
+    .card:hover{border-color:rgba(239,68,68,.45);transform:translateY(-2px)}
+    .lbl{font-size:11px;color:#64748b;letter-spacing:.05em}.val{font-size:22px;font-weight:700;color:#fff;margin-top:4px}
+    h3{font-size:16px;color:#fff;margin:6px 0 8px}.desc{font-size:13px;color:#94a3b8}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:#64748b}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div style="display:flex;align-items:center;gap:10px">
+        <svg width="78" height="24" viewBox="0 0 86 28" fill="none" style="filter:drop-shadow(0 0 8px rgba(239,68,68,.55))">
+          <path d="M18 4L5 17H22M18 4V25" stroke="#fff" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="bevel"/>
+          <path d="M35 6L41 3V25" stroke="#ef4444" stroke-width="3.2" stroke-linecap="square"/>
+          <path d="M76 3H56V13H72L76 17V22L72 25H55" stroke="#fff" stroke-width="3.2" stroke-linecap="square"/>
+        </svg>
+        <span class="badge mono">AIZ</span>
+      </div>
+      <div class="mono" style="font-size:11px;color:#94a3b8"><span class="dot"></span>STAGE 1 MVA &bull; SPEC v1.0</div>
+    </nav>
+
+    <section class="hero">
+      <span class="badge mono">POST-QUANTUM &bull; ZK-NATIVE &bull; INTENT SETTLEMENT</span>
+      <h1>The Verification &amp; Settlement Layer for Autonomous AI</h1>
+      <p class="sub"><strong>415</strong> shifts heavy AI compute off-chain and settles cryptographic proofs in &lt;400ms—featuring genesis NIST Post-Quantum security, native <code style="color:#fff">zkTLS</code>, and sub-cent stablecoin gas.</p>
+      <div class="btns">
+        <a href="./415-AIZ-Whitepaper.pdf" class="btn1">Download Whitepaper (PDF)</a>
+        <a href="https://github.com" target="_blank" class="btn2">GitHub</a>
+        <a href="https://x.com" target="_blank" class="btn2">X (Twitter)</a>
+      </div>
+
+      <div class="term mono">
+        <div style="color:#64748b;margin-bottom:8px">// 415 INTENT SETTLEMENT TRACE (SUB-SECOND BFT)</div>
+        <div><span style="color:#f87171">intent</span>: { agent: <span style="color:#e2e8f0">"0x415a...9f"</span>, maxFee: <span style="color:#34d399">"0.002 USDC"</span>, proof: <span style="color:#60a5fa">"zkTLS+STARK"</span> }</div>
+        <div style="margin-top:4px"><span style="color:#34d399">&#10003; verified</span> in 14ms &bull; sig: <span style="color:#e2e8f0">ML-DSA-65</span> &bull; finality: <span style="color:#fff">380ms</span></div>
+      </div>
+    </section>
+
+    <section class="bento">
+      <div class="card c3 mono"><div class="lbl">FINALITY</div><div class="val">&lt;400ms</div></div>
+      <div class="card c3 mono"><div class="lbl">SECURITY</div><div class="val">NIST PQC</div></div>
+      <div class="card c3 mono"><div class="lbl">GAS RAIL</div><div class="val">USDC/EURC</div></div>
+      <div class="card c3 mono"><div class="lbl">MAX SUPPLY</div><div class="val">41.5M AIZ</div></div>
+
+      <div class="card c6"><div class="lbl mono">01 // EXECUTION</div><h3>Off-Chain Compute + ZK &amp; zkTLS</h3><p class="desc">Consensus precompiles verify hash-based zkSTARKs and zkTLS web proofs in milliseconds—proving AI inference and HTTPS API data without revealing credentials.</p></div>
+      <div class="card c6"><div class="lbl mono">02 // TRANSACTIONS</div><h3>Protocol-Native Intents</h3><p class="desc">Agents sign outcome-driven intents instead of rigid transaction paths. Decentralized solvers compete to fulfill requests, fold recursive proofs, and eliminate MEV.</p></div>
+      <div class="card c6"><div class="lbl mono">03 // ECONOMICS</div><h3>Multi-Stablecoin Gas &amp; Streaming</h3><p class="desc">Zero volatile token friction. Fees settle in whitelisted stablecoins with built-in payment channels for high-frequency sub-cent AI micropayment streams.</p></div>
+      <div class="card c6"><div class="lbl mono">04 // IDENTITY</div><h3>Post-Quantum Smart Accounts</h3><p class="desc">Every address is a crypto-agile smart account supporting ML-DSA, SLH-DSA, and protocol-enforced spending guardrails for autonomous AI agents.</p></div>
+    </section>
+
+    <footer class="mono">
+      <span>415 PROTOCOL &bull; NATIVE TOKEN: AIZ</span>
+      <span><a href="./415-AIZ-Whitepaper.pdf" style="color:#f87171;text-decoration:none">WHITEPAPER PDF</a></span>
+    </footer>
+  </div>
+</body>
+</html>
