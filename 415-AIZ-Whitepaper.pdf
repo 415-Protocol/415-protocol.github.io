@@ -1,21 +1,133 @@
 %PDF-1.4
 1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj
-2 0 obj<< /Type /Pages /Kids [3 0 R] /Count 1 >>endobj
-3 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>endobj
-4 0 obj<< /Length 1438 >>stream
-BT /F1 10 Tf 45 740 Td 15 TL (415 (AIZ) Technical Whitepaper - Version 1.1) Tj T* (Post-Quantum, Intent-Centric, ZK-Native Settlement Layer for Autonomous AI Agents) Tj T* (Max Supply: 41,500,000 AIZ | Finality: <400ms BFT | Security: NIST PQC + Wall-415) Tj T* () Tj T* (1. Abstract & Architecture) Tj T* (415 shifts heavy AI compute off-chain and competes on Proofs Verified Per Second,) Tj T* (unifying NIST ML-DSA/SLH-DSA/ML-KEM, hash-based zkSTARKs, zkTLS web proofs,) Tj T* (protocol-native intents, and multi-stablecoin gas (USDC/EURC).) Tj T* () Tj T* (2. Active Defense Layer: The 415 Light-Year Wall (Wall-415)) Tj T* (- Zero-Friction Legitimate Path: Valid transactions settle in <400ms with zero overhead.) Tj T* (- Dual IP + Sender Strike Engine: Bounded 4,096-slot LRU table persisted to disk.) Tj T* (- Quantum-Safe Sequential Tarpit (415 x 2^52 Ceiling): At 3 strikes, requests require) Tj T* (  16-checkpoint sequential Keccak256 chains scaling up to ~1.86e18 sequential steps) Tj T* (  (~415-590 years on high-speed cores) with single-use nonces & Global Surge Breaker.) Tj T* () Tj T* (3. Tokenomics (41,500,000 AIZ) & Staged Roadmap) Tj T* (35% Validator/Prover Rewards | 25% Ecosystem & Grants | 20% Core R&D (4-yr lock)) Tj T* (12% Treasury & Liquidity | 8% Seed | Fee Loop: 70% Stakers, 20% AIZ Burn, 10% R&D.) Tj T* (Stage 1: EVM Intents | Stage 2 (Live): Rust ML-DSA-44 L1 + Wall-415 | Stage 3: Mainnet.) Tj T* ET
+2 0 obj<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>endobj
+3 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj
+4 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>endobj
+6 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>endobj
+7 0 obj<< /Length 6160 >>stream
+0.04 0.08 0.16 rg 0 778 612 14 re f
+0.06 0.09 0.16 rg BT /F2 20 Tf 46 746 Td (415 \(AIZ\) Whitepaper) Tj ET
+0.01 0.52 0.78 rg BT /F2 9.5 Tf 46 723 Td (Post-Quantum AI Settlement Layer | v1.1 | 41.5M Cap | <400ms) Tj ET
+0.82 0.86 0.91 RG 0.8 w 46 712 m 566 712 l S
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 698 Td (1. Overview) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 683 Td (415 replaces human-centric gas friction and elliptic curves with an off-chain verification engine) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 669.8 Td (built for autonomous AI.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 654.0999999999999 Td (Validators verify succinct proofs rather than re-running heavy workloads, uniting NIST PQC, zkSTARKs,) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 640.8999999999999 Td (zkTLS, stablecoin gas, and Wall-415.) Tj ET
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 618.1999999999998 Td (2. Core Architecture Matrix) Tj ET
+0.06 0.09 0.16 rg 46 585.1999999999998 520 19 re f
+1 1 1 rg BT /F2 8.4 Tf 52 591.1999999999998 Td (Area) Tj ET
+1 1 1 rg BT /F2 8.4 Tf 147 591.1999999999998 Td (Legacy Limitation) Tj ET
+1 1 1 rg BT /F2 8.4 Tf 342 591.1999999999998 Td (415 Design) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 555.7999999999998 520 29.4 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 572.6999999999998 Td (Quantum) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 572.6999999999998 Td (ECDSA & pairings fail against quantum) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 561.4999999999998 Td (attacks.) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 342 572.6999999999998 Td (Genesis ML-DSA, SLH-DSA, ML-KEM & STARKs.) Tj ET
+0.96 0.98 0.99 rg 46 526.3999999999999 520 29.4 re f
+0.82 0.86 0.91 RG 0.5 w 46 526.3999999999999 520 29.4 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 543.2999999999998 Td (Payments) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 543.2999999999998 Td (Volatile tokens block sub-cent AI) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 532.0999999999998 Td (calls.) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 342 543.2999999999998 Td (USDC/EURC gas & state streaming channels.) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 508.1999999999999 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 513.8999999999999 Td (Compute) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 513.8999999999999 Td (On-chain AI execution is unfeasible.) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 342 513.8999999999999 Td (Sub-second zkSTARK & zkTLS precompiles.) Tj ET
+0.96 0.98 0.99 rg 46 489.9999999999999 520 18.2 re f
+0.82 0.86 0.91 RG 0.5 w 46 489.9999999999999 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 495.6999999999999 Td (Routing) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 495.6999999999999 Td (Manual bridging and toxic MEV.) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 342 495.6999999999999 Td (Outcome-driven intents & solver competition.) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 460.5999999999999 520 29.4 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 477.4999999999999 Td (Defense) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 477.4999999999999 Td (Static rate limits fail against bot) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 147 466.2999999999999 Td (floods.) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 342 477.4999999999999 Td (Wall-415 sequential Keccak256 tarpits.) Tj ET
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 444.5999999999999 Td (3. Modular Protocol Stack) Tj ET
+0.01 0.52 0.78 rg BT /F2 10 Tf 46 426.5999999999999 Td (3.1 Off-Chain Compute & Hash-Based ZK) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 413.5999999999999 Td (- Validators check compact validity proofs instead of re-executing heavy logic, keeping state roots) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 400.3999999999999 Td (  lightweight.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 384.69999999999993 Td (- Hash-based zkSTARKs and zkTLS precompiles prove AI outputs and HTTPS responses without exposing) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 371.49999999999994 Td (  credentials.) Tj ET
+0.01 0.52 0.78 rg BT /F2 10 Tf 46 352.79999999999995 Td (3.2 Intents, Stablecoin Gas & Smart Accounts) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 339.79999999999995 Td (- Agents sign outcome-driven intents fulfilled by competing solvers, settling fees in USDC or EURC via) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 326.59999999999997 Td (  payment channels.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 310.9 Td (- Every address is a smart account supporting ML-DSA, SLH-DSA, ML-KEM channels, and daily spending) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 297.7 Td (  limits.) Tj ET
+0.01 0.52 0.78 rg BT /F2 10 Tf 46 279.0 Td (3.3 Active Defense: 415 Light-Year Wall \(Wall-415\)) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 266.0 Td (- Valid traffic settles in under 400ms with zero friction; bad signatures accrue IP and sender strikes) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 252.8 Td (  in a 4,096-slot LRU store.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 237.10000000000002 Td (- After 3 strikes, callers face 16-checkpoint sequential Keccak256 challenges scaling up to 415 x 2^52) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 223.90000000000003 Td (  steps \(~415-590 years on fast cores\), backed by single-use nonces and a global surge breaker.) Tj ET
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 201.20000000000005 Td (4. Consensus & Settlement Flow) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 186.20000000000005 Td (A streamlined PoS-BFT engine reaches finality in under 400ms using consensus validators alongside) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 173.00000000000006 Td (off-chain provers and solvers.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 157.30000000000007 Td (1. Agent signs a post-quantum intent. 2. Solver fetches data over ML-KEM and builds a zkTLS proof.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 144.10000000000008 Td (3. Provers fold 1,000+ proofs into one batch. 4. Validators verify and settle in one block.) Tj ET
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 121.40000000000009 Td (5. Supply & Token Allocation \(41.5M AIZ\)) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 106.40000000000009 Td (AIZ uses a fixed 41.5M supply cap \(18 decimals\) with zero inflation, backed by stablecoin gas.) Tj ET
+0.45 0.50 0.58 rg BT /F1 8 Tf 46 26 Td (415 PROTOCOL  |  AIZ TECHNICAL WHITEPAPER v1.1  |  PAGE 1 OF 2) Tj ET
 endstream
 endobj
-5 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj
+8 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>endobj
+9 0 obj<< /Length 3302 >>stream
+0.04 0.08 0.16 rg 0 778 612 14 re f
+0.06 0.09 0.16 rg 46 728 520 19 re f
+1 1 1 rg BT /F2 8.4 Tf 52 734 Td (Bucket) Tj ET
+1 1 1 rg BT /F2 8.4 Tf 192 734 Td (Share) Tj ET
+1 1 1 rg BT /F2 8.4 Tf 237 734 Td (Tokens) Tj ET
+1 1 1 rg BT /F2 8.4 Tf 317 734 Td (Schedule) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 709.8 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 715.5 Td (Staking & Provers) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 192 715.5 Td (35%) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 237 715.5 Td (14,525,000) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 317 715.5 Td (10-yr decay, halving every 2.5 yrs.) Tj ET
+0.96 0.98 0.99 rg 46 691.5999999999999 520 18.2 re f
+0.82 0.86 0.91 RG 0.5 w 46 691.5999999999999 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 697.3 Td (Ecosystem & Grants) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 192 697.3 Td (25%) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 237 697.3 Td (10,375,000) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 317 697.3 Td (10% TGE; 90% over 48 months.) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 673.3999999999999 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 679.0999999999999 Td (Core R&D Team) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 192 679.0999999999999 Td (20%) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 237 679.0999999999999 Td (8,300,000) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 317 679.0999999999999 Td (12-mo cliff + 36-mo linear vest.) Tj ET
+0.96 0.98 0.99 rg 46 655.1999999999998 520 18.2 re f
+0.82 0.86 0.91 RG 0.5 w 46 655.1999999999998 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 660.8999999999999 Td (Treasury & Liquidity) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 192 660.8999999999999 Td (12%) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 237 660.8999999999999 Td (4,980,000) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 317 660.8999999999999 Td (20% TGE; 80% locked 36 months.) Tj ET
+0.82 0.86 0.91 RG 0.5 w 46 636.9999999999998 520 18.2 re S
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 52 642.6999999999998 Td (Early Seed) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 192 642.6999999999998 Td (8%) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 237 642.6999999999998 Td (3,320,000) Tj ET
+0.15 0.20 0.28 rg BT /F1 8.2 Tf 317 642.6999999999998 Td (12-mo cliff + 24-mo vest; 0% TGE.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 627.9999999999998 Td (Fee Loop: 70% goes to validators/provers/solvers, 20% executes AIZ buyback-and-burn, and 10% funds) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 46 614.7999999999997 Td (PQC R&D.) Tj ET
+0.06 0.09 0.16 rg BT /F2 12.5 Tf 46 592.0999999999997 Td (6. Engineering Mitigations & Roadmap) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 577.0999999999997 Td (- Proof Compression: Recursive STARK folding bundles thousands of ML-DSA signatures into one compact) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 563.8999999999996 Td (  proof.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 548.1999999999996 Td (- Stage 1: Base Sepolia intent contracts and zkTLS solver prototype.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 532.4999999999995 Td (- Stage 2 \(Live\): Rust ML-DSA-44 L1 node with Wall-415 defense and 415-Q1 live explorer.) Tj ET
+0.20 0.25 0.33 rg BT /F1 9.4 Tf 54 516.7999999999995 Td (- Stage 3: Mainnet validator staking, recursive STARK aggregation, and USDC/EURC channels.) Tj ET
+0.45 0.50 0.58 rg BT /F1 8 Tf 46 26 Td (415 PROTOCOL  |  AIZ TECHNICAL WHITEPAPER v1.1  |  PAGE 2 OF 2) Tj ET
+endstream
+endobj
 xref
-0 6
+0 9
 0000000000 65535 f 
 0000000009 00000 n 
 0000000056 00000 n 
-0000000111 00000 n 
-0000000235 00000 n 
-0000001723 00000 n 
-trailer<< /Size 6 /Root 1 0 R >>
+0000000117 00000 n 
+0000000185 00000 n 
+0000000258 00000 n 
+0000000392 00000 n 
+0000006602 00000 n 
+0000006736 00000 n 
+trailer<< /Size 9 /Root 1 0 R >>
 startxref
-1791
+10088
 %%EOF
